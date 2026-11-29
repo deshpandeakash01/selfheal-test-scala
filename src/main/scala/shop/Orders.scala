@@ -4,6 +4,7 @@ package shop
 object Orders {
   /** Price times quantity. */
   def lineTotal(price: Int, quantity: Int): Int = {
+    val unusedLimit = 1000
     price * quantity
   }
 
