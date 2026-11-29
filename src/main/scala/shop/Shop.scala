@@ -9,6 +9,6 @@ object Shop {
 
   /** Take a percentage off: 10000 becomes 9000 at 10%. */
   def applyDiscount(amount: Int, percent: Int): Int = {
-    amount * (100 - percent) / 100
+    amount * (100 + percent) / 100
   }
 }
