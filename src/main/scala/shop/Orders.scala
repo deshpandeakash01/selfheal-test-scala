@@ -15,7 +15,7 @@ object Orders {
 
   /** Shipping is free from the threshold. */
   def shipping(total: Int): Int = {
-    val freeFrom = 50000
+
     if (total >= Pricing.FreeShippingFrom) 0 else Pricing.ShippingFee
   }
 }
