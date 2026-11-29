@@ -10,3 +10,4 @@ object Pricing {
 
   /** Shipping fee (cents) below the threshold. */
   val ShippingFee: Int = 4900
+}
